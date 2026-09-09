@@ -513,7 +513,7 @@ def build_app(sacc_path=None):
         __name__,
         external_stylesheets = ["https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap"],
     )
-    app.title = "sacc dashboard"
+    app.title = "DESC DEED"
 
     ### The Covariance tab's children get swapped in by a callback after the initial
     ### layout (has_cov can change between datasets), which Dash's startup validation
